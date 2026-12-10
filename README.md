@@ -116,7 +116,7 @@ Figure 2. Spatial frequency of potential unwrapping errors for the Grosses Gufer
 
 ## References
 
-Li, M., Liu, L., Fan, C., Delaloye, R., Sun, Z., & Rouyet, L. (2026). Correcting Unwrapping Errors Toward Reliable Rock Glacier Velocity From InSAR Time Series. Geophysical Research Letters, 53(20), Article e2026GL124711. https://doi.org/10.1029/2026GL124711
+Li, M., Liu, L., Fan, C., Delaloye, R., Sun, Z., & Rouyet, L. (2026). Correcting Unwrapping Errors Toward Reliable Rock Glacier Velocity From InSAR Time Series. Geophysical Research Letters, 53(20), e2026GL124711. https://doi.org/10.1029/2026GL124711
 
 Sun, Z., Liu, L., Fan, C., Hu, Y., Baldacchino, F., Bhattacharya, A., et al. (2025). Unveiling large‐scale velocity characteristics of rock glaciers in the Tibet‐Pamir‐Karakoram region using InSAR. International Journal of Applied Earth Observation and Geoinformation, 142, 104733. https://doi.org/10.1016/j.jag.2025.104733
 
